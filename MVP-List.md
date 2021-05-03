@@ -18,8 +18,8 @@ Minimum Features required for a minimum viable product, MVP.
     * Users can create notes/reminders in regards to inventory. i.e. what needs to be restocked
 
 # Bonus - Raw Materials Tracker
-    *User can equate how much raw material is needed to make one item and track raw material by quantity of product.
-        - i.e. if a candle maker needs 8oz of fragrance oil to make 12 candles, they can subtract (x) oz amount from that fragrance according to
+    * User can equate how much raw material is needed to make one item and track raw material by quantity of product.
+        ** i.e. if a candle maker needs 8oz of fragrance oil to make 12 candles, they can subtract (x) oz amount from that fragrance according to
           number of candles. 
 
 
