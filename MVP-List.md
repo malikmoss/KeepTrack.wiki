@@ -11,7 +11,7 @@ Minimum Features required for a minimum viable product, MVP.
     * Users can manually add or subtract items.
     * Users can create or delete a product to be tracked.
 
-# Create Categories (Tags?)
+# Create Categories
     * Users can sort and track items by category.
 
 # Notes
