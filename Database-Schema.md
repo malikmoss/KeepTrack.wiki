@@ -1,2 +1,1 @@
-[KeepTrack Schema]
-https://dbdiagram.io/d/6090cbb7b29a09603d133cb7
+![](https://github.com/malikmoss/KeepTrack/blob/main/wiki_images/dbschema.md)
